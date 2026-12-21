@@ -7,10 +7,13 @@
 
     <section id="about_author">
         <h2>About</h2>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta.</p>
-        <h3 style="text-align:center;">Contacts:</h3>
+        <p>
+            This is a fan-made website dedicated to the Sonic the Hedgehog franchise that was created as a project for the KVD/WTV course. Made by Pavel Stuchl and Filip Menhard. It is not affiliated with SEGA or any official Sonic media. The purpose of this site is to provide information, news, and resources for fans of Sonic and his universe.
+        </p>
+        <h3 style="text-align:center;">E-mails:</h3>
         <div style="text-align:center;">
-            <p>e-mail: omega.end74@gmail.com</p>
+            <p>stuchlp@students.zcu.cz</p>
+            <p>menhard@students.zcu.cz</p>
         </div>
     </section>
 

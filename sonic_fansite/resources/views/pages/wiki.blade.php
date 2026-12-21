@@ -6,13 +6,11 @@
     <section id="about_wiki">
         <h2>Wiki</h2>
 
-        <p>
-            Welcome to the Sonic Wiki! Here you can explore information about
-            the Sonic universe, including its characters, games, locations and
-            other topics.
+        <p style="text-align: center;">
+            Welcome to the Sonic Wiki! Here you can explore information about the Sonic universe, including its characters, games, locations and other topics.
         </p>
 
-        <p>
+        <p style="text-align: center;">
             Browse the available articles to learn more about the world of Sonic.
         </p>
 

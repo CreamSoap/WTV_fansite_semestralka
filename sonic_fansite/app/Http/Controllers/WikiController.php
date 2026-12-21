@@ -67,7 +67,7 @@ class WikiController extends Controller
         );
 
         // Load the article's Markdown text.
-        $textPath = public_path("src/txt/{$page->file_path}.md");
+        $textPath = resource_path("txt/{$page->file_path}.md");
 
         abort_unless(File::isFile($textPath), 404, 'Article text file not found.');
 
