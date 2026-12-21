@@ -1,2 +1,2 @@
 User-agent: *
-Disallow:
+Disallow:cd "C:\Users\omega\Documents\WTV_Sem\WTV_fansite_semestralka\sonic_fansite"

@@ -30,14 +30,28 @@
 
 <section id="news">
     <h2>Latest news</h2>
-    <div style="text-align: center;">
-        <a href="#">Placeholder news</a>
-        <a href="#">Placeholder news</a>
-        <a href="#">Placeholder news</a>
-        <a href="#">Placeholder news</a>
-        <a href="#">Placeholder news</a>
-        <a href="#">Placeholder news</a>
-        <a href="#">Placeholder news</a>
-        <a href="#">Placeholder news</a>
+
+    <div class="latest-news-list">
+
+        @foreach ($latestNewsItems as $item)
+
+            <a
+                href="{{ $item->link }}"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="{{ $item->title }}"
+            >
+                {{ $item->title ?? 'Untitled news post' }}
+            </a>
+
+        @endforeach
+
+        {{-- Fill remaining positions with placeholders. --}}
+        @for ($i = $latestNewsItems->count(); $i < 8; $i++)
+
+            <a href="#">PLACEHOLDER</a>
+
+        @endfor
+
     </div>
 </section>
