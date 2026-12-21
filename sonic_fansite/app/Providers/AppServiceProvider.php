@@ -3,6 +3,8 @@
 namespace App\Providers;
 
 use Illuminate\Support\ServiceProvider;
+use App\Models\WikiPage;
+use Illuminate\Support\Facades\View;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -19,6 +21,14 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+        View::composer('partials.side-panels', function ($view) {
+            $mostVisitedWikiPages = WikiPage::query()
+                ->orderByDesc('number_visited')
+                ->orderBy('id')
+                ->limit(8)
+                ->get();
+
+            $view->with('mostVisitedWikiPages', $mostVisitedWikiPages);
+        });
     }
 }

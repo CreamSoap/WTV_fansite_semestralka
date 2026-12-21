@@ -1,0 +1,359 @@
+:root{
+  --sonic-blue:#0879c9;
+  --sonic-blue-dark:#064b86;
+  --sonic-blue-bright:#1298e6;
+  --page-navy:#000000;
+  --panel-blue:rgba(0,102,180,0.16);
+  --radius-pixels:15px;
+}
+body{
+  background-color:var(--page-navy);
+  margin:10px;
+}
+article{
+  color:white;
+  background-image:url(./src/img/bg.png);
+  background-color:rgb(111,153,182);
+  background-repeat:no-repeat;
+  background-position:50% 0px;
+  border-radius: var(--radius-pixels);
+  text-shadow:-1px 0px black,0px 1px black,1px 0px black,0px -1px black,-1.25px 0px black,0px 1.25px black,1.25px 0px black,0px -1.25px black,-1.5px 0px black,0px 1.5px black,1.5px 0px black,0px -1.5px black;
+  width:80%;
+  margin:auto;
+}
+a{
+  text-decoration:none;
+  color:#a9dcff;
+}
+h2{
+  text-align:center;
+  font-size:35px;
+}
+a:hover{
+  color:var(--sonic-blue-bright);
+}
+h3{
+  font-size:30px;
+  margin-bottom:0
+}
+h4{
+  font-size:25px;
+  margin-bottom:0;
+  margin-top:0;
+}
+h5{
+  font-size:20px;
+  margin-bottom:0;
+  margin-top:10px;
+}
+.help{
+  color:gray;
+  border-bottom:1px dotted;
+  font-size:15px;
+  cursor:help;
+}
+#homepage{
+  text-decoration:none;
+}
+header{
+  background-color:var(--page-navy);
+  background-image:url(./src/img/head_bg1.png),url(./src/img/head_bg2.png);
+  background-size:auto 100%;
+  background-position:right,left;
+  border-top-left-radius:var(--radius-pixels);
+  border-top-right-radius:var(--radius-pixels);
+  background-repeat:no-repeat;
+}
+header h1{
+  color:var(--sonic-blue-bright);
+  font-size:75px;
+  text-align:center;
+}
+header h1 br{
+  display:none;
+}
+header,nav,section,aside,footer{
+  border:var(--sonic-blue) solid 2px;
+  box-sizing:border-box;
+}
+nav{
+  border-top:0;
+  border-bottom:0;
+  display:flex;
+  flex-wrap:wrap;
+}
+nav a{
+  text-decoration:none;
+  color:white;
+  display:block;
+  text-align:center;
+  width:25%;
+  flex:0 0 25%;
+  height:100%;
+  background-color:var(--sonic-blue-dark);
+  border-left:var(--sonic-blue) solid 2px;
+  box-sizing:border-box;
+}
+nav a:hover{
+  color:white;
+  background-color:var(--sonic-blue-bright);
+}
+nav a p{
+  padding:10px;
+  font-size:50px;
+  position:relative;
+  margin:0;
+}
+nav a:first-child{
+  border-left:0;
+}
+.searchbar{
+  width:100%;
+  height:30px;
+  text-align:center;
+  font-size:25px;
+  color:white;
+  background-color:#111;
+  border:var(--sonic-blue) solid 2px;
+  border-radius:10px;
+}
+::placeholder{
+  color:rgb(62, 62, 62);
+  opacity: 1;
+}
+:-ms-input-placeholder{
+  color:rgb(62, 62, 62);
+}
+::-ms-input-placeholder{
+  color:rgb(62, 62, 62);
+}
+#search_result{
+  text-align:center;
+}
+section,aside{
+  background-color:var(--panel-blue);
+}
+#about,#about_wiki,#about_author,#character_about{
+  width:100%;
+  border-bottom:0;
+  padding:0px 15% 20px;
+}
+#about p,#about_wiki p,#about_author p,#character_about p{
+  font-size:1.1em;
+}
+#about_wiki a{
+  display:list-item;
+  list-style:none;
+  text-align:center;
+  font-size:1.2em;
+}
+#most_visited{
+  float:left;
+  border-right:0;
+}
+#popular_forum{
+  float:right;
+  border-left:0;
+}
+#most_visited,#popular_forum{
+  width:30%;
+}
+#news{
+  margin:auto;
+  padding:10px;
+  width:40%;
+  padding:0px;
+}
+#most_visited,#popular_forum,#news{
+  border-bottom:0;
+}
+#most_visited div,#popular_forum div,#news div{
+  margin:auto;
+  box-sizing:border-box;
+  width:95%;
+  padding:0 0 10px 10px ;
+}
+#most_visited a,#popular_forum a,#news a{
+  display:list-item;
+  overflow:hidden;
+  white-space:nowrap;
+  text-overflow:ellipsis;
+  padding:10px 0px;
+  margin:0;
+  font-size:21px;
+}
+#most_visited p,#popular_forum p,#news p{
+  margin:0;
+}
+footer{
+  width:100%;
+  background-color:rgba(2,16,36,0.9);
+  border-top:2px solid var(--sonic-blue);
+  text-align:center;
+  clear:both;
+  border-bottom-left-radius:var(--radius-pixels);
+  border-bottom-right-radius:var(--radius-pixels);
+}
+.social_media{
+  font-size:1.15em;
+  padding:0px 20px;
+  position:relative;
+  top:-15px;
+}
+#disclaimer{
+  font-weight:bold;
+  font-style:italic;
+  font-size:1.2em;
+  padding:0px 5px;
+}
+#section_about_text p{
+  margin-top:0;
+  margin-bottom:15px;
+}
+#score_question, #score_form input{
+  display:none;
+}
+audio{
+  width:100%;
+  height:30px;
+  text-shadow:none;
+}
+.gallery{
+  height:400px;
+  margin-top:15px;
+}
+.gallery ol{
+  display:none;
+}
+.gallery-img{
+  width:66%;
+  height:400px;
+  margin-right:10px;
+  background:#111;
+  background-repeat:no-repeat;
+  background-size:auto 100%;
+  background-position:center;
+}
+.gallery-img div{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  text-align:center;
+  color:white;
+  font-size:1.3em;
+  background-color:rgba(0,0,0,0.5);
+}
+.help{
+  color:gray;
+  border-bottom:1px dotted;
+  font-size:15px;
+  cursor:help;
+}
+@media screen and (max-width:1450px){
+  body{
+    margin:0;
+  }
+  article{
+    width:100%;
+    background-size:100%;
+  }
+  header{
+    border-top-left-radius:0;
+    border-top-right-radius:0;
+  }
+  header h1 br{
+    display:flex;
+  }
+  #about,#about_wiki,#about_author,#character_about{
+    padding:0px 5% 20px;
+  }
+  footer{
+    border-bottom-left-radius:0;
+    border-bottom-right-radius:0;
+  }
+}
+@media screen and (max-width:1150px){
+  article{
+    background-image:none;
+    background-color:rgb(111,153,182);
+  }
+  header h1{
+    font-size:50px;
+  }
+  #most_visited,#popular_forum{
+    width:50%;
+  }
+  #most_visited,#popular_forum,#news{
+    background-color:rgba(0,0,0,0);
+    background-repeat:no-repeat;
+    background-position:center;
+  }
+  #most_visited{
+    background-image:url(./src/img/bg_side.png),url(./src/img/wiki-bg.png); /*opacity for wiki, forum and news bg-imgs is 65%*/
+    background-size:auto 100%,auto 100%;
+  }
+  #popular_forum{
+    border-left:var(--sonic-blue) solid 2px;
+    background-image:url(./src/img/bg_side.png),url(./src/img/forum-bg.png);
+    background-size:auto 100%,auto 100%;
+  }
+  #news{
+    width:100%;
+    clear:both;
+    background-image:url(./src/img/bg_side.png),url(./src/img/news-bg.png);
+    background-size:auto 100%,auto 100%;
+  }
+  #news div{
+    width:50%
+  }
+}
+@media screen and (max-width:850px){
+  nav a{
+    width:50%;
+    flex-basis:50%;
+  }
+  #nav_news{
+    border-left:0;
+  }
+  #nav_news,#nav_about{
+    border-top:var(--sonic-blue) solid 2px;
+  }
+  #most_visited,#popular_forum{
+    float:none;
+    width:100%;
+  }
+  #most_visited{
+    border-right:var(--sonic-blue) solid 2px;
+  }
+  #most_visited div,#popular_forum div{
+    width:50%;
+  }
+}
+@media screen and (max-width:720px){
+  header{
+    background-image:url(./src/img/head_bg2.png);
+    background-position:right;
+  }
+  header h1{
+    text-align:left;
+    font-size:45px;
+    position:relative;
+    left:20px;
+  }
+  nav a p{
+    font-size:35px;
+  }
+}
+@media screen and (max-width:480px){
+  header{
+    background-image:none;
+  }
+  header h1{
+    text-align:center;
+    font-size:42px;
+    left:0;
+  }
+  nav a p{
+    font-size:30px;
+  }
+}
